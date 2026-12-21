@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t">
+  <title id="t">A friendly neighbourhood street with townhouses, trees, a park bench and neighbours walking together</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd8e6"/><stop offset=".6" stop-color="#ece6dc"/><stop offset="1" stop-color="#f4efe6"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6dc"/><stop offset=".45" stop-color="#f6dfa6" stop-opacity=".85"/><stop offset="1" stop-color="#f6dfa6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9eef5"/><stop offset="1" stop-color="#b8c4d6"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa982"/><stop offset="1" stop-color="#6f8d66"/>
+    </linearGradient>
+    <g id="win"><rect width="50" height="64" rx="2" fill="url(#glass)"/><line x1="25" y1="0" x2="25" y2="64" stroke="#373657" stroke-opacity=".3" stroke-width="2"/></g>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="300" cy="230" r="200" fill="url(#sun)"/>
+  <circle cx="300" cy="230" r="58" fill="#fbf1d4"/>
+  <g fill="#fff" opacity=".75">
+    <ellipse cx="1150" cy="170" rx="120" ry="24"/><ellipse cx="1210" cy="152" rx="66" ry="28"/>
+    <ellipse cx="700" cy="120" rx="80" ry="18"/>
+  </g>
+
+  <!-- distant skyline -->
+  <g fill="#a7adc2" opacity=".5">
+    <rect x="40" y="420" width="80" height="200"/><rect x="130" y="380" width="54" height="240"/>
+    <rect x="1380" y="400" width="70" height="220"/><rect x="1460" y="360" width="50" height="260"/><rect x="1520" y="440" width="80" height="180"/>
+  </g>
+
+  <!-- row of townhouses -->
+  <g>
+    <!-- house 1: brick -->
+    <path d="M200 430 L330 340 L460 430 Z" fill="#2b2a45"/>
+    <rect x="210" y="430" width="240" height="250" fill="#a8604b"/>
+    <use href="#win" x="240" y="460"/><use href="#win" x="370" y="460"/>
+    <rect x="300" y="580" width="56" height="100" rx="2" fill="#373657"/><circle cx="345" cy="632" r="4" fill="#f6dfa6"/>
+    <use href="#win" x="240" y="580" transform="scale(1)"/>
+    <rect x="292" y="566" width="72" height="10" fill="#e7e3e0"/>
+    <!-- house 2: navy modern -->
+    <rect x="450" y="360" width="260" height="320" fill="#373657"/>
+    <rect x="440" y="350" width="280" height="14" fill="#e7e3e0"/>
+    <use href="#win" x="480" y="390"/><use href="#win" x="560" y="390"/><use href="#win" x="640" y="390"/>
+    <use href="#win" x="480" y="490"/><use href="#win" x="640" y="490"/>
+    <rect x="555" y="580" width="60" height="100" rx="2" fill="#f6dfa6"/>
+    <rect x="470" y="476" width="230" height="8" fill="#e7e3e0"/>
+    <ellipse cx="520" cy="474" rx="26" ry="10" fill="#6f9a62"/><ellipse cx="660" cy="474" rx="22" ry="9" fill="#6f9a62"/>
+    <!-- house 3: beige stone -->
+    <path d="M700 410 L835 320 L970 410 Z" fill="#2b2a45"/>
+    <rect x="710" y="410" width="250" height="270" fill="#e7e3e0"/>
+    <use href="#win" x="740" y="440"/><use href="#win" x="880" y="440"/>
+    <use href="#win" x="740" y="560"/>
+    <rect x="860" y="580" width="56" height="100" rx="2" fill="#7b5b45"/><circle cx="905" cy="632" r="4" fill="#f6dfa6"/>
+    <rect x="852" y="566" width="72" height="10" fill="#cfcac3"/>
+    <!-- house 4: grey -->
+    <rect x="960" y="380" width="240" height="300" fill="#5a5a7a"/>
+    <rect x="950" y="370" width="260" height="14" fill="#e7e3e0"/>
+    <use href="#win" x="990" y="410"/><use href="#win" x="1110" y="410"/>
+    <use href="#win" x="990" y="520"/><use href="#win" x="1110" y="520"/>
+    <rect x="1052" y="580" width="56" height="100" rx="2" fill="#2b2a45"/>
+    <!-- house 5: brick -->
+    <path d="M1190 440 L1310 360 L1430 440 Z" fill="#2b2a45"/>
+    <rect x="1200" y="440" width="220" height="240" fill="#b56f57"/>
+    <use href="#win" x="1225" y="470"/><use href="#win" x="1345" y="470"/>
+    <rect x="1282" y="580" width="56" height="100" rx="2" fill="#373657"/>
+  </g>
+
+  <!-- sidewalk & road -->
+  <rect x="0" y="680" width="1600" height="60" fill="#e7e3e0"/>
+  <rect x="0" y="736" width="1600" height="6" fill="#cfcac3"/>
+  <rect x="0" y="742" width="1600" height="258" fill="url(#grass)"/>
+  <path d="M0 800 H1600" stroke="#7f9a74" stroke-width="2" opacity=".5"/>
+
+  <!-- street trees -->
+  <g>
+    <rect x="135" y="600" width="10" height="90" fill="#5b4a3a"/>
+    <ellipse cx="140" cy="560" rx="62" ry="76" fill="#5f8a55"/><ellipse cx="158" cy="540" rx="34" ry="42" fill="#79a46a"/>
+    <rect x="1475" y="610" width="10" height="80" fill="#5b4a3a"/>
+    <ellipse cx="1480" cy="570" rx="58" ry="72" fill="#5f8a55"/><ellipse cx="1462" cy="552" rx="30" ry="38" fill="#79a46a"/>
+  </g>
+
+  <!-- park bench -->
+  <g fill="#7b5b45">
+    <rect x="1080" y="800" width="170" height="12" rx="3"/>
+    <rect x="1080" y="774" width="170" height="10" rx="3"/>
+    <rect x="1092" y="812" width="8" height="40" fill="#2b2a45"/><rect x="1230" y="812" width="8" height="40" fill="#2b2a45"/>
+  </g>
+
+  <!-- people (simple friendly figures) -->
+  <g>
+    <!-- parent + child walking -->
+    <circle cx="560" cy="770" r="20" fill="#d7a98a"/>
+    <path d="M538 792 h44 l8 90 h-60 z" fill="#373657"/>
+    <rect x="542" y="880" width="14" height="60" fill="#2b2a45"/><rect x="564" y="880" width="14" height="60" fill="#2b2a45"/>
+    <path d="M588 810 l28 26" stroke="#373657" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="632" cy="820" r="14" fill="#c48f70"/>
+    <path d="M616 836 h32 l6 56 h-44 z" fill="#86b276"/>
+    <rect x="620" y="890" width="10" height="40" fill="#2b2a45"/><rect x="636" y="890" width="10" height="40" fill="#2b2a45"/>
+    <!-- couple chatting -->
+    <circle cx="860" cy="768" r="20" fill="#8d5f45"/>
+    <path d="M838 790 h44 l10 96 h-64 z" fill="#e7e3e0"/>
+    <rect x="842" y="884" width="14" height="58" fill="#373657"/><rect x="866" y="884" width="14" height="58" fill="#373657"/>
+    <circle cx="940" cy="772" r="19" fill="#e0b597"/>
+    <path d="M918 792 h44 l16 100 h-76 z" fill="#a8604b"/>
+    <rect x="926" y="890" width="12" height="52" fill="#2b2a45"/><rect x="946" y="890" width="12" height="52" fill="#2b2a45"/>
+    <!-- speech hint -->
+    <g fill="#fff" opacity=".9">
+      <rect x="876" y="700" width="56" height="34" rx="12"/><path d="M890 732 l-6 14 l18 -12z"/>
+    </g>
+    <g fill="#a8604b"><circle cx="893" cy="717" r="4"/><circle cx="904" cy="717" r="4"/><circle cx="915" cy="717" r="4"/></g>
+    <!-- person on bench -->
+    <circle cx="1170" cy="736" r="18" fill="#c48f70"/>
+    <path d="M1150 756 h40 l4 46 h-48 z" fill="#5a5a7a"/>
+    <path d="M1150 800 h52 v12 h-52z" fill="#2b2a45"/><rect x="1190" y="806" width="12" height="44" fill="#2b2a45"/>
+    <!-- dog -->
+    <g fill="#7b5b45">
+      <ellipse cx="370" cy="900" rx="34" ry="16"/><circle cx="404" cy="884" r="12"/>
+      <rect x="346" y="908" width="6" height="22"/><rect x="384" y="908" width="6" height="22"/>
+      <path d="M336 896 q-16 -8 -18 -22" stroke="#7b5b45" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- hearts / birds -->
+  <g stroke="#373657" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55">
+    <path d="M820 220 q10 -10 20 0 q10 -10 20 0"/><path d="M880 250 q7 -7 14 0 q7 -7 14 0"/>
+  </g>
+</svg>

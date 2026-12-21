@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t">
+  <title id="t">An architect's desk with a blueprint, drafting tools and a finished building model</title>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6ee"/><stop offset="1" stop-color="#efe9df"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a7558"/><stop offset="1" stop-color="#7b5b45"/>
+    </linearGradient>
+    <linearGradient id="bp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a4d7a"/><stop offset="1" stop-color="#373657"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9eef5"/><stop offset="1" stop-color="#b8c4d6"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy="0" r="1">
+      <stop offset="0" stop-color="#fbf1d4" stop-opacity=".9"/><stop offset="1" stop-color="#fbf1d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+  <!-- window with city view -->
+  <rect x="1060" y="80" width="420" height="380" rx="4" fill="#cfd8e6"/>
+  <g fill="#a7adc2" opacity=".7"><rect x="1080" y="290" width="70" height="170"/><rect x="1160" y="240" width="50" height="220"/><rect x="1220" y="310" width="90" height="150"/><rect x="1330" y="260" width="60" height="200"/><rect x="1400" y="320" width="60" height="140"/></g>
+  <path d="M1270 80 V460 M1060 270 H1480" stroke="#e7e3e0" stroke-width="12"/>
+  <rect x="1060" y="80" width="420" height="380" rx="4" fill="none" stroke="#e7e3e0" stroke-width="16"/>
+
+  <!-- lamp light -->
+  <path d="M300 160 L60 760 H760 Z" fill="url(#lamp)" opacity=".7"/>
+  <!-- desk lamp -->
+  <g stroke="#2b2a45" stroke-width="12" stroke-linecap="round" fill="none">
+    <path d="M140 640 L220 360 L320 170"/>
+  </g>
+  <path d="M260 120 L380 170 L330 230 L230 190 Z" fill="#373657"/>
+  <ellipse cx="140" cy="648" rx="60" ry="14" fill="#2b2a45"/>
+
+  <!-- desk -->
+  <path d="M0 620 H1600 V1000 H0 Z" fill="url(#desk)"/>
+  <rect x="0" y="612" width="1600" height="14" fill="#a8835f"/>
+
+  <!-- blueprint sheet in perspective -->
+  <g transform="translate(260 650)">
+    <path d="M60 0 H880 L980 300 H-40 Z" fill="url(#bp)"/>
+    <path d="M60 0 H880 L980 300 H-40 Z" fill="url(#grid)"/>
+    <!-- elevation drawing -->
+    <g stroke="#fff" stroke-opacity=".85" stroke-width="3" fill="none">
+      <path d="M230 250 L260 60 H620 L650 250 Z"/>
+      <path d="M248 190 H632 M254 130 H626"/>
+      <path d="M330 60 V250 M440 60 V250 M550 60 V250"/>
+      <path d="M260 60 L320 30 H560 L620 60"/>
+    </g>
+    <g stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="8 6" fill="none">
+      <path d="M200 30 V270 M690 30 V270 M200 280 H690"/>
+    </g>
+    <g fill="#fff" fill-opacity=".7"><rect x="760" y="210" width="140" height="10"/><rect x="760" y="232" width="100" height="8"/><rect x="760" y="252" width="120" height="8"/></g>
+  </g>
+
+  <!-- set square -->
+  <path d="M1000 900 L1180 700 L1180 900 Z" fill="#f6dfa6" fill-opacity=".85" stroke="#c9a85c" stroke-width="3"/>
+  <path d="M1110 870 L1160 816 L1160 870 Z" fill="#7b5b45" opacity=".9"/>
+  <!-- ruler -->
+  <g transform="rotate(-8 400 900)">
+    <rect x="160" y="890" width="520" height="40" rx="4" fill="#e7e3e0"/>
+    <g stroke="#373657" stroke-width="2">
+      <path d="M180 890v16M200 890v10M220 890v16M240 890v10M260 890v16M280 890v10M300 890v16M320 890v10M340 890v16M360 890v10M380 890v16M400 890v10M420 890v16M440 890v10M460 890v16M480 890v10M500 890v16M520 890v10M540 890v16M560 890v10M580 890v16M600 890v10M620 890v16M640 890v10M660 890v16"/>
+    </g>
+  </g>
+  <!-- pencil -->
+  <g transform="rotate(28 900 760)">
+    <rect x="780" y="748" width="230" height="22" fill="#f6dfa6"/>
+    <rect x="780" y="748" width="230" height="7" fill="#e9c97a"/>
+    <path d="M1010 748 L1050 759 L1010 770 Z" fill="#e0c3a0"/><path d="M1038 755 L1050 759 L1038 763 Z" fill="#2b2a45"/>
+    <rect x="760" y="748" width="22" height="22" fill="#cfcac3"/><rect x="742" y="748" width="20" height="22" rx="4" fill="#d98d7b"/>
+  </g>
+
+  <!-- building model on the desk -->
+  <g>
+    <ellipse cx="1320" cy="690" rx="200" ry="26" fill="#000" opacity=".12"/>
+    <path d="M1220 400 L1330 360 L1330 690 L1220 700 Z" fill="#fff"/>
+    <path d="M1330 360 L1440 400 L1440 700 L1330 690 Z" fill="#dcdbe6"/>
+    <path d="M1220 400 L1330 360 L1440 400 L1330 440 Z" fill="#7da56f"/>
+    <g fill="url(#glass)">
+      <rect x="1236" y="420" width="24" height="34"/><rect x="1272" y="410" width="24" height="34"/><rect x="1306" y="400" width="16" height="34"/>
+      <rect x="1236" y="480" width="24" height="34"/><rect x="1272" y="470" width="24" height="34"/><rect x="1306" y="460" width="16" height="34"/>
+      <rect x="1236" y="540" width="24" height="34"/><rect x="1272" y="530" width="24" height="34"/><rect x="1306" y="520" width="16" height="34"/>
+      <rect x="1236" y="600" width="24" height="34"/><rect x="1272" y="590" width="24" height="34"/><rect x="1306" y="580" width="16" height="34"/>
+    </g>
+    <g fill="#373657" opacity=".55">
+      <path d="M1344 410 l22 8 v34 l-22 -8z"/><path d="M1380 423 l22 8 v34 l-22 -8z"/><path d="M1414 435 l16 6 v34 l-16 -6z"/>
+      <path d="M1344 470 l22 8 v34 l-22 -8z"/><path d="M1380 483 l22 8 v34 l-22 -8z"/><path d="M1414 495 l16 6 v34 l-16 -6z"/>
+      <path d="M1344 530 l22 8 v34 l-22 -8z"/><path d="M1380 543 l22 8 v34 l-22 -8z"/><path d="M1414 555 l16 6 v34 l-16 -6z"/>
+      <path d="M1344 590 l22 8 v34 l-22 -8z"/><path d="M1380 603 l22 8 v34 l-22 -8z"/><path d="M1414 615 l16 6 v34 l-16 -6z"/>
+    </g>
+    <circle cx="1262" cy="388" r="12" fill="#6f9a62"/><circle cx="1400" cy="392" r="10" fill="#6f9a62"/>
+  </g>
+
+  <!-- quality badge -->
+  <g transform="translate(900 300)">
+    <circle r="92" fill="#373657"/>
+    <circle r="76" fill="none" stroke="#f6dfa6" stroke-width="4" stroke-dasharray="6 8"/>
+    <path d="M-38 2 L-10 30 L42 -28" stroke="#f6dfa6" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#f6dfa6">
+    <path d="M760 210 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+    <path d="M1030 420 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+  </g>
+
+  <!-- coffee cup -->
+  <g>
+    <path d="M60 760 h90 l-10 90 h-70 z" fill="#e7e3e0"/>
+    <path d="M150 780 q34 0 30 30 q-4 26 -34 22" stroke="#e7e3e0" stroke-width="10" fill="none"/>
+    <ellipse cx="105" cy="762" rx="45" ry="10" fill="#7b5b45"/>
+  </g>
+</svg>

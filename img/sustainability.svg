@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t">
+  <title id="t">Sustainable mid-rise building with a green roof, solar panels, trees and a wind turbine</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd8e6"/>
+      <stop offset=".55" stop-color="#ece6dc"/>
+      <stop offset="1" stop-color="#f4efe6"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff6dc"/>
+      <stop offset=".45" stop-color="#f6dfa6" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f6dfa6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c8b0"/><stop offset="1" stop-color="#a9bba0"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa982"/><stop offset="1" stop-color="#6f8d66"/>
+    </linearGradient>
+    <linearGradient id="facade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#47466b"/><stop offset="1" stop-color="#373657"/>
+    </linearGradient>
+    <linearGradient id="facadeSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c2b47"/><stop offset="1" stop-color="#24233b"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9eef5"/><stop offset="1" stop-color="#b8c4d6"/>
+    </linearGradient>
+    <linearGradient id="solar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b6c93"/><stop offset="1" stop-color="#2f3a5c"/>
+    </linearGradient>
+    <pattern id="win" width="64" height="72" patternUnits="userSpaceOnUse" x="572" y="430">
+      <rect x="10" y="12" width="44" height="46" rx="2" fill="url(#glass)"/>
+      <rect x="10" y="12" width="44" height="46" rx="2" fill="#fff" opacity=".0"/>
+      <line x1="32" y1="12" x2="32" y2="58" stroke="#373657" stroke-opacity=".35" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <!-- sky & sun -->
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1230" cy="250" r="230" fill="url(#sun)"/>
+  <circle cx="1230" cy="250" r="70" fill="#fbf1d4"/>
+
+  <!-- soft clouds -->
+  <g fill="#fff" opacity=".75">
+    <ellipse cx="330" cy="200" rx="120" ry="26"/><ellipse cx="400" cy="182" rx="70" ry="30"/>
+    <ellipse cx="930" cy="140" rx="90" ry="20"/><ellipse cx="980" cy="126" rx="50" ry="22"/>
+  </g>
+
+  <!-- distant city skyline -->
+  <g fill="#a7adc2" opacity=".55">
+    <rect x="60" y="520" width="70" height="200"/><rect x="140" y="470" width="50" height="250"/>
+    <rect x="200" y="545" width="90" height="175"/><rect x="1300" y="500" width="60" height="220"/>
+    <rect x="1370" y="450" width="44" height="270"/><rect x="1385" y="410" width="6" height="40"/>
+    <rect x="1425" y="530" width="100" height="190"/>
+  </g>
+
+  <!-- wind turbines -->
+  <g stroke="#ffffff" stroke-linecap="round" fill="none">
+    <line x1="270" y1="640" x2="270" y2="330" stroke-width="7"/>
+    <g transform="translate(270 330)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+        <path d="M0 0 L-6 -128 Q0 -138 6 -128 Z" fill="#fff" stroke="none"/>
+        <path d="M0 0 L-6 -128 Q0 -138 6 -128 Z" fill="#fff" stroke="none" transform="rotate(120)"/>
+        <path d="M0 0 L-6 -128 Q0 -138 6 -128 Z" fill="#fff" stroke="none" transform="rotate(240)"/>
+      </g>
+      <circle r="9" fill="#fff" stroke="none"/>
+    </g>
+    <line x1="420" y1="660" x2="420" y2="440" stroke-width="5" opacity=".85"/>
+    <g transform="translate(420 440)" opacity=".85">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="40" to="400" dur="11s" repeatCount="indefinite"/>
+        <path d="M0 0 L-4 -88 Q0 -95 4 -88 Z" fill="#fff" stroke="none"/>
+        <path d="M0 0 L-4 -88 Q0 -95 4 -88 Z" fill="#fff" stroke="none" transform="rotate(120)"/>
+        <path d="M0 0 L-4 -88 Q0 -95 4 -88 Z" fill="#fff" stroke="none" transform="rotate(240)"/>
+      </g>
+      <circle r="6" fill="#fff" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- hills -->
+  <path d="M0 700 C 250 610 480 650 700 690 S 1200 600 1600 680 V1000 H0 Z" fill="url(#hillBack)"/>
+
+  <!-- building: side face -->
+  <path d="M1040 380 L1120 350 L1120 842 L1040 872 Z" fill="url(#facadeSide)"/>
+  <g fill="#8c97b0" opacity=".55">
+    <path d="M1054 460 l52 -19 v42 l-52 19z"/><path d="M1054 532 l52 -19 v42 l-52 19z"/>
+    <path d="M1054 604 l52 -19 v42 l-52 19z"/><path d="M1054 676 l52 -19 v42 l-52 19z"/>
+    <path d="M1054 748 l52 -19 v42 l-52 19z"/>
+  </g>
+
+  <!-- building: front facade -->
+  <rect x="560" y="380" width="480" height="480" fill="url(#facade)"/>
+  <rect x="572" y="430" width="456" height="360" fill="url(#win)"/>
+  <!-- balcony slabs with planters -->
+  <g>
+    <rect x="552" y="500" width="496" height="8" fill="#e7e3e0"/>
+    <rect x="552" y="572" width="496" height="8" fill="#e7e3e0"/>
+    <rect x="552" y="644" width="496" height="8" fill="#e7e3e0"/>
+    <rect x="552" y="716" width="496" height="8" fill="#e7e3e0"/>
+  </g>
+  <g fill="#6f9a62">
+    <ellipse cx="600" cy="498" rx="22" ry="10"/><ellipse cx="760" cy="498" rx="26" ry="11"/><ellipse cx="930" cy="498" rx="22" ry="10"/>
+    <ellipse cx="680" cy="570" rx="24" ry="10"/><ellipse cx="860" cy="570" rx="28" ry="11"/><ellipse cx="1005" cy="570" rx="20" ry="9"/>
+    <ellipse cx="620" cy="642" rx="26" ry="11"/><ellipse cx="800" cy="642" rx="22" ry="10"/><ellipse cx="960" cy="642" rx="24" ry="10"/>
+    <ellipse cx="710" cy="714" rx="22" ry="10"/><ellipse cx="900" cy="714" rx="26" ry="11"/>
+  </g>
+  <g fill="#86b276">
+    <ellipse cx="606" cy="492" rx="12" ry="7"/><ellipse cx="768" cy="491" rx="14" ry="7"/>
+    <ellipse cx="868" cy="563" rx="15" ry="7"/><ellipse cx="628" cy="635" rx="14" ry="7"/>
+    <ellipse cx="908" cy="707" rx="14" ry="7"/>
+  </g>
+  <!-- trailing vines -->
+  <g stroke="#6f9a62" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M760 506 q-4 18 2 34"/><path d="M860 578 q5 20 -2 38"/><path d="M620 650 q-5 16 1 30"/>
+  </g>
+
+  <!-- ground floor -->
+  <rect x="560" y="790" width="480" height="82" fill="#2b2a45"/>
+  <rect x="580" y="800" width="200" height="60" fill="url(#glass)" opacity=".9"/>
+  <rect x="800" y="800" width="80" height="60" fill="#f6dfa6"/>
+  <rect x="900" y="800" width="120" height="60" fill="url(#glass)" opacity=".9"/>
+
+  <!-- green roof -->
+  <path d="M556 380 L1040 380 L1120 350 L636 350 Z" fill="#7da56f"/>
+  <path d="M552 376 L1044 376 L1044 386 L552 386 Z" fill="#e7e3e0"/>
+  <path d="M1044 376 L1124 346 L1124 356 L1044 386 Z" fill="#cfcac3"/>
+  <g fill="#93bb82">
+    <ellipse cx="620" cy="372" rx="30" ry="14"/><ellipse cx="700" cy="368" rx="22" ry="12"/>
+    <ellipse cx="1000" cy="370" rx="26" ry="13"/>
+  </g>
+  <!-- roof trees -->
+  <g>
+    <rect x="652" y="320" width="5" height="40" fill="#5b4a3a"/>
+    <circle cx="655" cy="314" r="24" fill="#6f9a62"/><circle cx="668" cy="304" r="16" fill="#86b276"/>
+    <rect x="980" y="330" width="5" height="34" fill="#5b4a3a"/>
+    <circle cx="983" cy="324" r="20" fill="#6f9a62"/><circle cx="972" cy="316" r="12" fill="#86b276"/>
+  </g>
+  <!-- solar panels -->
+  <g>
+    <g transform="translate(730 318) skewX(-22)">
+      <rect width="88" height="46" rx="3" fill="url(#solar)"/>
+      <path d="M22 0v46M44 0v46M66 0v46M0 23h88" stroke="#9fb0d4" stroke-opacity=".6" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(832 318) skewX(-22)">
+      <rect width="88" height="46" rx="3" fill="url(#solar)"/>
+      <path d="M22 0v46M44 0v46M66 0v46M0 23h88" stroke="#9fb0d4" stroke-opacity=".6" stroke-width="1.5"/>
+    </g>
+    <path d="M760 364 v8 M850 364 v8 M862 364 v8 M952 364 v8" stroke="#2b2a45" stroke-width="4"/>
+    <!-- glint -->
+    <path d="M760 326 l40 0" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- foreground hill -->
+  <path d="M0 850 C 300 800 520 872 800 872 S 1300 830 1600 845 V1000 H0 Z" fill="url(#hillFront)"/>
+  <!-- path -->
+  <path d="M800 872 C 780 905 700 940 620 1000 H760 C 800 955 830 905 840 872 Z" fill="#e7e3e0" opacity=".85"/>
+
+  <!-- foreground trees -->
+  <g>
+    <rect x="456" y="760" width="10" height="90" fill="#5b4a3a"/>
+    <ellipse cx="461" cy="730" rx="56" ry="70" fill="#5f8a55"/><ellipse cx="478" cy="712" rx="32" ry="40" fill="#79a46a"/>
+    <rect x="1200" y="770" width="10" height="80" fill="#5b4a3a"/>
+    <ellipse cx="1205" cy="740" rx="50" ry="64" fill="#5f8a55"/><ellipse cx="1188" cy="722" rx="28" ry="36" fill="#79a46a"/>
+    <rect x="1300" y="790" width="8" height="60" fill="#5b4a3a"/>
+    <ellipse cx="1304" cy="770" rx="36" ry="46" fill="#6c9660"/>
+    <rect x="360" y="800" width="8" height="60" fill="#5b4a3a"/>
+    <ellipse cx="364" cy="780" rx="34" ry="44" fill="#6c9660"/>
+  </g>
+
+  <!-- leaves in the breeze -->
+  <g fill="#86b276">
+    <path d="M1080 250 q18 -14 34 0 q-18 14 -34 0z" transform="rotate(-20 1097 250)"/>
+    <path d="M1150 300 q14 -11 26 0 q-14 11 -26 0z" transform="rotate(15 1163 300)"/>
+    <path d="M520 260 q16 -12 30 0 q-16 12 -30 0z" transform="rotate(-35 535 260)"/>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#373657" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6">
+    <path d="M760 200 q10 -10 20 0 q10 -10 20 0"/><path d="M820 230 q7 -7 14 0 q7 -7 14 0"/>
+  </g>
+</svg>
