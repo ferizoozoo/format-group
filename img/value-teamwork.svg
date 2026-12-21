@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Three colleagues in hard hats standing together in front of a building</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e6"/><stop offset="1" stop-color="#f4efe6"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dfa6"/><stop offset="1" stop-color="#c9a85c"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sky)"/>
+  <rect x="128" y="36" width="144" height="364" fill="#a7adc2"/>
+  <g fill="#f4efe6"><rect x="146" y="56" width="26" height="34"/><rect x="187" y="56" width="26" height="34"/><rect x="228" y="56" width="26" height="34"/></g>
+  <path d="M50 400 V288 C50 252 74 240 108 240 C142 240 166 252 166 288 V400 Z" fill="#a8604b" stroke="#f4efe6" stroke-width="5"/>
+  <rect x="95" y="218" width="26" height="32" rx="10" fill="#8d5f45"/>
+  <circle cx="108" cy="196" r="34" fill="#8d5f45"/>
+  <path d="M72 190 C72 140 144 140 144 190 Z" fill="#f6dfa6"/>
+  <rect x="63" y="184" width="90" height="11" rx="5.5" fill="#f6dfa6"/>
+  <path d="M234 400 V288 C234 252 258 240 292 240 C326 240 350 252 350 288 V400 Z" fill="#6f9a62" stroke="#f4efe6" stroke-width="5"/>
+  <rect x="279" y="218" width="26" height="32" rx="10" fill="#e0b597"/>
+  <circle cx="292" cy="196" r="34" fill="#e0b597"/>
+  <path d="M256 190 C256 140 328 140 328 190 Z" fill="#f6dfa6"/>
+  <rect x="247" y="184" width="90" height="11" rx="5.5" fill="#f6dfa6"/>
+  <path d="M142 400 V268 C142 232 166 220 200 220 C234 220 258 232 258 268 V400 Z" fill="#373657" stroke="#f4efe6" stroke-width="5"/>
+  <rect x="187" y="198" width="26" height="32" rx="10" fill="#c48f70"/>
+  <circle cx="200" cy="176" r="34" fill="#c48f70"/>
+  <path d="M164 170 C164 120 236 120 236 170 Z" fill="#fff"/>
+  <rect x="155" y="164" width="90" height="11" rx="5.5" fill="#fff"/>
+</svg>

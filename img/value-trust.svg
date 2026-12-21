@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">A home protected by a shield</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8e6"/><stop offset="1" stop-color="#f4efe6"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dfa6"/><stop offset="1" stop-color="#c9a85c"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sky)"/>
+  <path d="M200 62 C240 90 282 100 318 100 V196 C318 268 268 318 200 346 C132 318 82 268 82 196 V100 C118 100 160 90 200 62 Z" fill="#373657" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M122 194 L200 128 L278 194" fill="none" stroke="#a8604b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M144 194 L200 147 L256 194 V270 H144 Z" fill="#fff"/>
+  <path d="M170 216 l22 24 l40 -48" fill="none" stroke="#6f9a62" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

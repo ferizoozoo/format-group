@@ -108,7 +108,7 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
   </nav>
   <div style="max-width:844px;margin:0 auto;display:flex;flex-direction:column;gap:16px">
     <h1 style="margin:0 0 8px;font-weight:400;font-size:clamp(40px,3.6vw,64px);line-height:1.1;letter-spacing:-.02em">Projects</h1>
-    <p style="margin:0;font-size:20px;font-weight:300;line-height:1.8;text-wrap:pretty">Located in Toronto and operating across the GTA, we specialize in multi-family homes, mixed-use residential developments and mid to high-rise condominiums. Take a look at our current, upcoming and past projects.</p>
+    <p style="margin:0;font-size:20px;font-weight:300;line-height:1.8;text-wrap:pretty">Located in Toronto and operating across the GTA, we specialize in multi-family homes, mixed-use residential developments and mid to high-rise condominiums. Take a look at our current, completed and former projects.</p>
   </div>
 </header>
 
@@ -116,21 +116,22 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
 <div data-screen-label="Filter" style="background:#373657;padding:0 clamp(20px,5.4vw,104px) 64px">
   <div role="group" aria-label="Filter projects" style="display:flex;flex-wrap:wrap;gap:10px;padding-top:28px;border-top:1px solid rgba(255,255,255,.2)">
     <button class="fg-tab" data-act="fAll" aria-pressed="true">All <span style="opacity:.6;font-size:12px">10</span></button>
-    <button class="fg-tab" data-act="fUpcoming" aria-pressed="false">Upcoming <span style="opacity:.6;font-size:12px">5</span></button>
-    <button class="fg-tab" data-act="fPast" aria-pressed="false">Completed <span style="opacity:.6;font-size:12px">5</span></button>
+    <button class="fg-tab" data-act="fCurrent" aria-pressed="false">Current <span style="opacity:.6;font-size:12px">5</span></button>
+    <button class="fg-tab" data-act="fCompleted" aria-pressed="false">Completed <span style="opacity:.6;font-size:12px">4</span></button>
+    <button class="fg-tab" data-act="fFormer" aria-pressed="false">Former <span style="opacity:.6;font-size:12px">1</span></button>
   </div>
 </div>
 
 <!-- Project list -->
 <section data-screen-label="Project list" style="background:#373657;padding:8px clamp(20px,5.4vw,104px) 98px;display:flex;flex-direction:column;gap:96px">
-  <div data-if="showUpcoming">
+  <div id="current" data-if="showCurrent" style="scroll-margin-top:120px">
   <div style="display:flex;flex-direction:column;gap:32px" class="fg-group">
     <div style="display:flex">
-      <h2 style="margin:0;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em">UPCOMING PROJECTS<span aria-label="5 projects" style="display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;background:#fff;color:#373657;font-size:12px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums">5</span></h2>
+      <h2 style="margin:0;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em">CURRENT PROJECTS<span aria-label="5 projects" style="display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;background:#fff;color:#373657;font-size:12px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums">5</span></h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:56px 32px;align-items:start">
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-lakeshore.jpg" alt="Rendering of 42 Lakeshore Road West" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Upcoming</span></a>
+      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-lakeshore.jpg" alt="Rendering of 42 Lakeshore Road West" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Current</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">42 Lakeshore Rd. West, Oakville</h3>
@@ -146,7 +147,7 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
       </div>
     </article>
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-davis.jpg" alt="Rendering of 315 Davis Drive" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Upcoming</span></a>
+      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-davis.jpg" alt="Rendering of 315 Davis Drive" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Current</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">315 Davis Dr., Newmarket</h3>
@@ -162,7 +163,7 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
       </div>
     </article>
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-sandfield.jpg" alt="Rendering of 2 Sandfield Road" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Upcoming</span></a>
+      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-sandfield.jpg" alt="Rendering of 2 Sandfield Road" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Current</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">2 Sandfield Rd., Toronto</h3>
@@ -178,7 +179,7 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
       </div>
     </article>
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-kirtling.jpg" alt="Rendering of 16 Kirtling Place townhomes" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Upcoming</span></a>
+      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-kirtling.jpg" alt="Rendering of 16 Kirtling Place townhomes" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Current</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">16 Kirtling Pl., Toronto</h3>
@@ -194,7 +195,7 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
       </div>
     </article>
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="https://earlscourtcondo.ca" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/earlscourt-hero.jpg" alt="Rendering of Earlscourt Condos on St. Clair Avenue West" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Upcoming</span></a>
+      <a href="https://earlscourtcondo.ca" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/earlscourt-hero.jpg" alt="Rendering of Earlscourt Condos on St. Clair Avenue West" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Current</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
           <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">Earlscourt Condos</h3>
@@ -212,10 +213,10 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
     </div>
   </div>
   </div>
-  <div data-if="showPast">
+  <div id="completed" data-if="showCompleted" style="scroll-margin-top:120px">
   <div style="display:flex;flex-direction:column;gap:32px" class="fg-group">
     <div style="display:flex">
-      <h2 style="margin:0;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em">PAST PROJECTS<span aria-label="5 projects" style="display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;background:#fff;color:#373657;font-size:12px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums">5</span></h2>
+      <h2 style="margin:0;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em">COMPLETED PROJECTS<span aria-label="4 projects" style="display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;background:#fff;color:#373657;font-size:12px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums">4</span></h2>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:56px 32px;align-items:start">
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
@@ -251,22 +252,6 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
       </div>
     </article>
     <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
-      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-queensway.jpg" alt="Rendering of 875 The Queensway" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Completed</span></a>
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
-        <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
-          <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">875 The Queensway, Toronto</h3>
-          <p style="margin:0;font-size:14px;font-weight:300;line-height:1.5;color:rgba(255,255,255,.7)">South Etobicoke, Toronto · ~180 suites</p>
-        </div>
-        <button class="fg-more" data-act="toggle7" aria-expanded="false" style="flex:none;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:none;color:#fff;font-family:'Inter',sans-serif;font-size:13px;cursor:pointer">Details <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true" style="transform:rotate(0deg);transition:transform .2s"><path d="M2 4l4 4 4-4" fill="none" stroke="#fff" stroke-width="1.4"/></svg></button>
-      </div>
-      <div data-if="open7" hidden>
-        <div style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)">
-          <p style="margin:0;font-size:16px;font-weight:300;line-height:1.8;color:rgba(255,255,255,.88)">Located on The Queensway in South Etobicoke, this project has approx. 180 units ranging from 540 sq.ft to 1130 sq.ft.</p>
-          <p style="margin:14px 0 0;font-size:16px;font-weight:300;line-height:1.8"><a href="contact.html" class="fg-ul">Register for updates →</a></p>
-        </div>
-      </div>
-    </article>
-    <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
       <a href="http://3686.ca" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-3686-rendering.jpg" alt="Rendering of 3686 St. Clair East towns" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Completed</span></a>
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
         <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
@@ -295,6 +280,31 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
         <div style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)">
           <p style="margin:0;font-size:16px;font-weight:300;line-height:1.8;color:rgba(255,255,255,.88)">707 Dovercourt is a boutique loft building located at Bloor and Dovercourt Road. With modern finishes and only five floors, this building has a total of 75 units ranging from 384 sq.ft. for bachelor suites to 866 sq.ft. for a two-bedroom plus den.</p>
           
+        </div>
+      </div>
+    </article>
+    </div>
+  </div>
+  </div>
+  <div id="former" data-if="showFormer" style="scroll-margin-top:120px">
+  <div style="display:flex;flex-direction:column;gap:32px" class="fg-group">
+    <div style="display:flex">
+      <h2 style="margin:0;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-family:'Inter',sans-serif;font-size:13px;font-weight:500;letter-spacing:.16em">FORMER PROJECTS<span aria-label="1 project" style="display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 8px;border-radius:999px;background:#fff;color:#373657;font-size:12px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums">1</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:56px 32px;align-items:start">
+    <article style="display:flex;flex-direction:column;min-width:0;color:#fff">
+      <a href="contact.html" class="fg-zoom" style="position:relative;display:block;aspect-ratio:4/3"><img src="img/proj-queensway.jpg" alt="Rendering of 875 The Queensway" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;top:16px;left:16px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:#373657;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase;font-size:11px;letter-spacing:.14em">Former</span></a>
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:20px">
+        <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <h3 style="margin:0;font-weight:400;font-size:clamp(21px,1.4vw,26px);line-height:1.25;letter-spacing:-.02em">875 The Queensway, Toronto</h3>
+          <p style="margin:0;font-size:14px;font-weight:300;line-height:1.5;color:rgba(255,255,255,.7)">South Etobicoke, Toronto · ~180 suites</p>
+        </div>
+        <button class="fg-more" data-act="toggle7" aria-expanded="false" style="flex:none;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:none;color:#fff;font-family:'Inter',sans-serif;font-size:13px;cursor:pointer">Details <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden="true" style="transform:rotate(0deg);transition:transform .2s"><path d="M2 4l4 4 4-4" fill="none" stroke="#fff" stroke-width="1.4"/></svg></button>
+      </div>
+      <div data-if="open7" hidden>
+        <div style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2)">
+          <p style="margin:0;font-size:16px;font-weight:300;line-height:1.8;color:rgba(255,255,255,.88)">Located on The Queensway in South Etobicoke, this project has approx. 180 units ranging from 540 sq.ft to 1130 sq.ft.</p>
+          <p style="margin:14px 0 0;font-size:16px;font-weight:300;line-height:1.8"><a href="contact.html" class="fg-ul">Register for updates →</a></p>
         </div>
       </div>
     </article>
@@ -389,7 +399,7 @@ fgFx();
     var b=e.target.closest('[data-act]');if(!b)return;var a=b.getAttribute('data-act');var m;
     if((m=a.match(/^toggle(\d+)$/))){var el=q('open'+m[1]);var open=el.hidden;el.hidden=!open;b.setAttribute('aria-expanded',open);var s=b.querySelector('svg');if(s)s.style.transform='rotate('+(open?180:0)+'deg)';}
     else if((m=a.match(/^cToggle(\d+)$/))){var el2=q('cOpen'+m[1]);var o=el2.hidden;el2.hidden=!o;b.setAttribute('aria-expanded',o);var ic=b.querySelector('[data-icon]');if(ic)ic.textContent=o?'\u2212':'+';}
-    else if((m=a.match(/^f(All|Current|Upcoming|Past)$/))){var k=m[1];['Current','Upcoming','Past'].forEach(function(g){show('show'+g,k==='All'||k===g);});document.querySelectorAll('.fg-tab').forEach(function(t){t.setAttribute('aria-pressed',t.getAttribute('data-act')==='f'+k);});}
+    else if((m=a.match(/^f(All|Current|Completed|Former)$/))){var k=m[1];['Current','Completed','Former'].forEach(function(g){show('show'+g,k==='All'||k===g);});document.querySelectorAll('.fg-tab').forEach(function(t){t.setAttribute('aria-pressed',t.getAttribute('data-act')==='f'+k);});}
     else if(a==='onSubscribe'){var i=document.getElementById('fg-email');if(i&&/\S+@\S+\.\S+/.test(i.value)){show('notSubscribed',false);show('subscribed',true);}else if(i){i.focus();}}
     else if(a==='onSend'){e.preventDefault();var req=['fn','ln','em','msg'].map(function(id){return document.getElementById(id);});var bad=req.filter(function(x){return x&&!x.value.trim();});if(bad.length){bad[0].focus();bad.forEach(function(x){x.style.borderColor='#b3261e';});return;}show('notSent',false);show('sent',true);}
   });
