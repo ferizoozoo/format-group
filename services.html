@@ -81,6 +81,17 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
 @media (max-width:699px){.fg-svcgrid{grid-template-columns:1fr;gap:10px}.fg-svc{flex-direction:row;gap:16px;padding:14px 18px;text-align:left}.fg-svc-n{position:static;order:3;margin-left:auto}.fg-svc-ic{width:48px;height:48px}.fg-svc-ic img{width:32px;height:23px}}
 .fg-social{transition:background .2s ease}
 .fg-social:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.fg-flip{perspective:1000px;cursor:default;border-radius:4px}
+.fg-flip:focus-visible{outline:2px solid #373657;outline-offset:4px}
+.fg-flip-in{display:grid;height:100%;min-height:230px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.fg-flip-f,.fg-flip-b{grid-area:1/1;min-width:0;border-radius:4px;box-shadow:0 1px 3px rgba(55,54,87,.08);-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.fg-flip-f{background:#fff;justify-content:center}
+.fg-flip-b{display:flex;align-items:center;justify-content:center;padding:20px 16px;background:#373657;color:#fff;text-align:center;transform:rotateY(180deg)}
+.fg-flip-b p{margin:0;font-size:15px;font-weight:300;line-height:1.5;text-wrap:pretty}
+.fg-flip:focus-visible .fg-flip-in,.fg-flip.is-flipped .fg-flip-in{transform:rotateY(180deg)}
+@media (hover:hover){.fg-flip:hover .fg-flip-in{transform:rotateY(180deg)}}
+@media (max-width:699px){.fg-flip-in{min-height:104px}.fg-flip-f{justify-content:flex-start}.fg-flip-b{padding:14px 18px}}
+@media (prefers-reduced-motion:reduce){.fg-flip-in{transition:none}}
 @media (min-width:1000px){.fg-formcard{grid-column:span 2}.fg-introp{grid-column:span 3}}
 </style>
 </head>
@@ -92,8 +103,8 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
 
 <!-- Hero -->
 <header id="top" data-fx data-screen-label="Hero" style="position:relative;height:100vh;min-height:560px;background:#373657;overflow:hidden">
-  <img class="fx-clip" src="img/services-hero.jpg" alt="Staircase and dining room in a Format Group home" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
-  <div style="position:absolute;inset:0 0 auto 0;height:220px;background:linear-gradient(180deg,rgba(24,23,44,.55),rgba(24,23,44,0))"></div>
+  <img class="fx-clip" src="img/services-hero-team.jpg" alt="Team reviewing architectural floor plans together around a table" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+  <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,23,44,.72) 0%,rgba(24,23,44,.28) 38%,rgba(24,23,44,.28) 60%,rgba(24,23,44,.6) 100%)"></div>
   <nav class="fg-nav" aria-label="Main" style="position:absolute;top:0;left:0;right:0;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px;padding:34px clamp(20px,5.4vw,104px)">
     <div style="display:flex;gap:clamp(16px,2vw,38px);font-family:'Inter',sans-serif;font-size:13.7px;font-weight:300;flex-wrap:wrap">
       <a href="about.html" style="color:#fff">About</a>
@@ -116,36 +127,65 @@ input::placeholder,textarea::placeholder{color:#8f8f8f}
 
 <!-- Intro -->
 <section data-screen-label="Intro" style="background:#fff;min-height:420px;padding:67px clamp(20px,5.4vw,104px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(24px,5vw,96px);align-content:center;align-items:start">
-  <div style="display:flex;flex-direction:column;gap:18px;padding-top:12px"><p style="margin:0;font-family:'Inter',sans-serif;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#373657">What we do</p></div>
   <p class="fg-introp" style="min-width:0;margin:0;max-width:1080px;font-size:clamp(21px,1.4vw,26px);font-weight:300;line-height:1.7;color:#2b2b2c;text-wrap:pretty">Format Group provides a diverse range of real estate development and construction services to fulfill mandates such as auditing an existing property, conducting site evaluations and due diligence, assisting in the acquisition of properties, obtaining development approvals and facilitating the final construction.</p>
 </section>
 
 <!-- Services grid -->
 <section data-screen-label="Services list" style="background:#e7e3e0;padding:clamp(34px,4.2vw,67px) clamp(16px,5vw,96px)">
   <div class="fg-svcgrid">
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-site-selection.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Site selection and land acquisition</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Site selection and land acquisition">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-site-selection.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Site selection and land acquisition</h3>
+        </div>
+        <div class="fg-flip-b"><p>We find and assess sites with real potential, then guide the purchase from due diligence through to closing.</p></div>
+      </div>
     </div>
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-feasibility.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Project feasibility studies</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Project feasibility studies">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-feasibility.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Project feasibility studies</h3>
+        </div>
+        <div class="fg-flip-b"><p>We test zoning, costs and market demand early, so you know if a project works before you commit.</p></div>
+      </div>
     </div>
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-approvals.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Planning and other development approvals</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Planning and other development approvals">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-approvals.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Planning and other development approvals</h3>
+        </div>
+        <div class="fg-flip-b"><p>We manage applications and work with the city and community to move your project toward approval.</p></div>
+      </div>
     </div>
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-design-coordination.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Architectural and engineering design coordination</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Architectural and engineering design coordination">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-design-coordination.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Architectural and engineering design coordination</h3>
+        </div>
+        <div class="fg-flip-b"><p>We keep architects, engineers and consultants aligned, so the design stays buildable and on budget.</p></div>
+      </div>
     </div>
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-financing.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Project financing</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Project financing">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-financing.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Project financing</h3>
+        </div>
+        <div class="fg-flip-b"><p>We prepare budgets and help structure the equity and loans that carry a project from land to completion.</p></div>
+      </div>
     </div>
-    <div class="fg-card fg-svc" style="background:#fff">
-      <span class="fg-svc-ic"><img src="img/svc-marketing.jpg" alt=""></span>
-      <h3 class="fg-svc-t">Marketing and sales coordination</h3>
+    <div class="fg-flip" tabindex="0" role="group" aria-label="Marketing and sales coordination">
+      <div class="fg-flip-in">
+        <div class="fg-svc fg-flip-f">
+          <span class="fg-svc-ic"><img src="img/svc-marketing.jpg" alt=""></span>
+          <h3 class="fg-svc-t">Marketing and sales coordination</h3>
+        </div>
+        <div class="fg-flip-b"><p>We bring together branding, sales teams and launch plans to connect each project with the right buyers.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -250,6 +290,15 @@ fgFx();
     else if(a==='onSubscribe'){var i=document.getElementById('fg-email');if(i&&/\S+@\S+\.\S+/.test(i.value)){show('notSubscribed',false);show('subscribed',true);}else if(i){i.focus();}}
     else if(a==='onSend'){e.preventDefault();var req=['fn','ln','em','msg'].map(function(id){return document.getElementById(id);});var bad=req.filter(function(x){return x&&!x.value.trim();});if(bad.length){bad[0].focus();bad.forEach(function(x){x.style.borderColor='#b3261e';});return;}show('notSent',false);show('sent',true);}
   });
+})();
+(function(){
+  // Touch screens have no hover: tap flips a card, and flips it back.
+  if(!window.matchMedia||!matchMedia('(hover: none)').matches)return;
+  var cards=[].slice.call(document.querySelectorAll('.fg-flip'));
+  cards.forEach(function(c){c.addEventListener('click',function(){
+    var on=!c.classList.contains('is-flipped');
+    cards.forEach(function(o){o.classList.toggle('is-flipped',o===c&&on);});
+  });});
 })();
 </script>
 </body>
